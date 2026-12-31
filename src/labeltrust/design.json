@@ -1,0 +1,185 @@
+{
+ "task sets": 341,
+ "items": 318213,
+ "labels": 2148302,
+ "sets with a same-answer person": 108,
+ "right": {
+  "labeltrust": [
+   93.62,
+   92.1,
+   94.97
+  ],
+  "majority vote": [
+   89.68,
+   88.67,
+   90.73
+  ],
+  "weighing people by reliability": [
+   92.51,
+   90.84,
+   93.95
+  ],
+  "Dawid-Skene": [
+   90.85,
+   89.34,
+   92.18
+  ]
+ },
+ "lead": {
+  "majority vote": [
+   3.94,
+   2.7,
+   5.13
+  ],
+  "weighing people by reliability": [
+   1.11,
+   0.76,
+   1.59
+  ],
+  "Dawid-Skene": [
+   2.77,
+   1.99,
+   3.68
+  ]
+ },
+ "right, every set equal": {
+  "labeltrust": 92.03,
+  "majority vote": 90.56,
+  "weighing people by reliability": 86.61,
+  "Dawid-Skene": 88.16
+ },
+ "by kind": {
+  "50": {
+   "sets": 97,
+   "items": 135335,
+   "labeltrust": 95.57,
+   "majority vote": 90.03,
+   "weighing people by reliability": 95.57,
+   "Dawid-Skene": 94.1
+  },
+  "52": {
+   "sets": 99,
+   "items": 18389,
+   "labeltrust": 88.27,
+   "majority vote": 87.13,
+   "weighing people by reliability": 69.64,
+   "Dawid-Skene": 84.77
+  },
+  "53": {
+   "sets": 99,
+   "items": 90696,
+   "labeltrust": 87.81,
+   "majority vote": 86.9,
+   "weighing people by reliability": 87.69,
+   "Dawid-Skene": 86.47
+  },
+  "56": {
+   "sets": 6,
+   "items": 45000,
+   "labeltrust": 99.5,
+   "majority vote": 93.68,
+   "weighing people by reliability": 99.51,
+   "Dawid-Skene": 96.91
+  },
+  "69": {
+   "sets": 25,
+   "items": 4942,
+   "labeltrust": 89.48,
+   "majority vote": 86.84,
+   "weighing people by reliability": 89.5,
+   "Dawid-Skene": 82.98
+  },
+  "126": {
+   "sets": 15,
+   "items": 23851,
+   "labeltrust": 98.59,
+   "majority vote": 93.33,
+   "weighing people by reliability": 98.59,
+   "Dawid-Skene": 83.93
+  }
+ },
+ "look again": {
+  "labeltrust": {
+   "share of all mistakes in the least sure 5%": 26.9,
+   "share of all mistakes in the least sure 10%": 45.9,
+   "share of all mistakes in the least sure 20%": 69.2,
+   "mistakes left after checking 10%": 3.45
+  },
+  "majority vote": {
+   "share of all mistakes in the least sure 5%": 26.9,
+   "share of all mistakes in the least sure 10%": 43.9,
+   "share of all mistakes in the least sure 20%": 74.7,
+   "mistakes left after checking 10%": 5.78
+  },
+  "weighing people by reliability": {
+   "share of all mistakes in the least sure 5%": 22.6,
+   "share of all mistakes in the least sure 10%": 37.5,
+   "share of all mistakes in the least sure 20%": 55.5,
+   "mistakes left after checking 10%": 4.68
+  },
+  "Dawid-Skene": {
+   "share of all mistakes in the least sure 5%": 23.5,
+   "share of all mistakes in the least sure 10%": 39.7,
+   "share of all mistakes in the least sure 20%": 58.1,
+   "mistakes left after checking 10%": 5.52
+  }
+ },
+ "confidence": [
+  {
+   "from": 0,
+   "to": 0.5,
+   "items": 4787,
+   "said": 45.0,
+   "right": 57.7
+  },
+  {
+   "from": 0.5,
+   "to": 0.6,
+   "items": 11620,
+   "said": 55.0,
+   "right": 69.2
+  },
+  {
+   "from": 0.6,
+   "to": 0.7,
+   "items": 12537,
+   "said": 65.1,
+   "right": 75.0
+  },
+  {
+   "from": 0.7,
+   "to": 0.8,
+   "items": 15526,
+   "said": 75.2,
+   "right": 82.0
+  },
+  {
+   "from": 0.8,
+   "to": 0.9,
+   "items": 25100,
+   "said": 85.7,
+   "right": 87.8
+  },
+  {
+   "from": 0.9,
+   "to": 0.95,
+   "items": 29495,
+   "said": 93.0,
+   "right": 93.7
+  },
+  {
+   "from": 0.95,
+   "to": 0.99,
+   "items": 96535,
+   "said": 97.6,
+   "right": 97.9
+  },
+  {
+   "from": 0.99,
+   "to": 1,
+   "items": 122613,
+   "said": 99.7,
+   "right": 98.6
+  }
+ ]
+}

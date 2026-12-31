@@ -1,0 +1,23 @@
+[project]
+name = "labeltrust"
+version = "0.1.0"
+description = "When people label the same things and disagree, find the likely right answer and who to trust"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+labeltrust = "labeltrust.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+study = ["numpy>=2", "pyarrow>=17"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/labeltrust"]
